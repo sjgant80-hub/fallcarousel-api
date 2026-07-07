@@ -1,0 +1,19 @@
+{
+  "name": "@ai-native-solutions/fallcarousel-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP API proxy for fallcarousel · ◊ fallcarousel · sovereign LinkedIn carousel builder · 1.39x reach format · prime 367",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallcarousel-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
